@@ -1,0 +1,10 @@
+pandas
+numpy
+requests
+beautifulsoup4
+lxml
+selenium
+networkx
+python-louvain
+matplotlib
+pyvis

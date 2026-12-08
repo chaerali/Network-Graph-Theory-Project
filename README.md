@@ -59,3 +59,11 @@ The project found that the parliament appeared more efficient in the later terms
 Betweenness-centrality values were not significant enough to identify influential bridges in most terms. The XVIII term had somewhat more relevant values, but removing its highest-betweenness politicians did not substantially change the network structure.
 
 The report concludes that the model provides useful insights into parliamentary structure and efficiency and could be extended to countries with different electoral systems.
+
+## Running Locally
+
+1. Install dependencies: `python -m pip install -r requirements.txt`
+2. Run `python verify_data.py` from this directory.
+3. Change to `Simulation/` before running `data_cleaning.ipynb`, `networks.ipynb`, or `charts.ipynb`.
+
+A fallback XVIII-term senator party file is saved as `Simulation/senatori 18_ completo con posizione.csv`. It derives from local Senate party data and prevents the notebook’s former missing-file reference from stopping execution at that cell. Institutional scraping notebooks are optional and require live access to Italian parliamentary websites.
